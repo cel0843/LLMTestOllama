@@ -1,0 +1,108 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  padding: 15px;
+  margin: 0;
+  border-bottom: 1px solid #eee;
+  background-color: #fff;
+}
+
+#chat-log {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #f9f9f9;
+}
+
+.msg {
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.msg-user {
+  align-self: flex-end;
+  background-color: #dcf8c6; /* Pastel Green */
+  color: #333;
+  border-bottom-right-radius: 2px;
+}
+
+.msg-assistant {
+  align-self: flex-start;
+  background-color: #e8e8e8; /* Pastel Gray */
+  color: #333;
+  border-bottom-left-radius: 2px;
+}
+
+.input-area {
+  padding: 20px;
+  border-top: 1px solid #eee;
+  background-color: #fff;
+  display: flex;
+  gap: 10px;
+}
+
+#user-input {
+  flex: 1;
+  height: 60px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  resize: none;
+  font-family: inherit;
+}
+
+#user-input:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+#send-btn {
+  padding: 0 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+#send-btn:hover {
+  background-color: #45a049;
+}
